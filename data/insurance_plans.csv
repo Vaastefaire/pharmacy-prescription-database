@@ -1,0 +1,9 @@
+insurance_id,provider_name,plan_type
+1,Bluewater Health,PPO
+2,Lone Star Mutual,HMO
+3,Gulf Coast Care,EPO
+4,Pinecrest Insurance,PPO
+5,Summit Health Alliance,HMO
+6,Medicare Part D (Synthetic),Medicare
+7,State Medicaid (Synthetic),Medicaid
+8,Riverbend Benefits,PPO

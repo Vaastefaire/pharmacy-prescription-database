@@ -1,0 +1,31 @@
+medication_id,name,type,strength,form
+1,Lisinopril,Antihypertensive,10 mg,Tablet
+2,Amlodipine,Antihypertensive,5 mg,Tablet
+3,Metoprolol,Beta Blocker,50 mg,Tablet
+4,Atorvastatin,Statin,20 mg,Tablet
+5,Simvastatin,Statin,40 mg,Tablet
+6,Metformin,Antidiabetic,500 mg,Tablet
+7,Glipizide,Antidiabetic,5 mg,Tablet
+8,Insulin Glargine,Antidiabetic,100 units/mL,Injection
+9,Levothyroxine,Thyroid,50 mcg,Tablet
+10,Amoxicillin,Antibiotic,500 mg,Capsule
+11,Azithromycin,Antibiotic,250 mg,Tablet
+12,Ciprofloxacin,Antibiotic,500 mg,Tablet
+13,Doxycycline,Antibiotic,100 mg,Capsule
+14,Sertraline,Antidepressant,50 mg,Tablet
+15,Escitalopram,Antidepressant,10 mg,Tablet
+16,Fluoxetine,Antidepressant,20 mg,Capsule
+17,Alprazolam,Anxiolytic,0.5 mg,Tablet
+18,Omeprazole,Proton Pump Inhibitor,20 mg,Capsule
+19,Pantoprazole,Proton Pump Inhibitor,40 mg,Tablet
+20,Ibuprofen,NSAID,400 mg,Tablet
+21,Naproxen,NSAID,500 mg,Tablet
+22,Albuterol,Bronchodilator,90 mcg,Inhaler
+23,Montelukast,Antiasthmatic,10 mg,Tablet
+24,Cetirizine,Antihistamine,10 mg,Tablet
+25,Prednisone,Corticosteroid,10 mg,Tablet
+26,Gabapentin,Anticonvulsant,300 mg,Capsule
+27,Warfarin,Anticoagulant,5 mg,Tablet
+28,Clopidogrel,Antiplatelet,75 mg,Tablet
+29,Furosemide,Diuretic,40 mg,Tablet
+30,Amoxicillin Suspension,Antibiotic,250 mg/5 mL,Liquid

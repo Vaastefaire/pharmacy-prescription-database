@@ -1,0 +1,16 @@
+prescriber_id,first_name,last_name,specialty,license_number,contact_info,department_id
+1,Jennifer,Hartman,Cardiology,TX-149000,dr.hartman@example-health.org,1
+2,Michael,Okonkwo,Family Medicine,TX-697909,dr.okonkwo@example-health.org,2
+3,Priya,Raman,Endocrinology,TX-428816,dr.raman@example-health.org,3
+4,Robert,Silva,Psychiatry,TX-563494,dr.silva@example-health.org,4
+5,Laura,Teague,Pediatrics,TX-826113,dr.teague@example-health.org,5
+6,David,Abrams,Cardiology,TX-829541,dr.abrams@example-health.org,1
+7,Angela,Lindqvist,Family Medicine,TX-337361,dr.lindqvist@example-health.org,2
+8,Kenneth,Mbeki,Endocrinology,TX-400514,dr.mbeki@example-health.org,3
+9,Sofia,Castellano,Psychiatry,TX-725449,dr.castellano@example-health.org,4
+10,Brian,Doyle,Pediatrics,TX-565813,dr.doyle@example-health.org,5
+11,Nadia,Farouk,Cardiology,TX-733515,dr.farouk@example-health.org,1
+12,Gregory,Gallagher,Family Medicine,TX-402006,dr.gallagher@example-health.org,2
+13,Monica,Hoshino,Endocrinology,TX-945102,dr.hoshino@example-health.org,3
+14,Victor,Iverson,Psychiatry,TX-666770,dr.iverson@example-health.org,4
+15,Elaine,Jaramillo,Pediatrics,TX-692147,dr.jaramillo@example-health.org,5
